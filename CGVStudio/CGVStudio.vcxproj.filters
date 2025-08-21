@@ -115,6 +115,9 @@
     <ClCompile Include="..\..\src\TerrainShader.cpp">
       <Filter>Quelldateien\utils\shader</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\src\hilfsklasse.cpp">
+      <Filter>Quelldateien\utils\yourclasses</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\src\Camera.h">
@@ -200,6 +203,9 @@
     </ClInclude>
     <ClInclude Include="..\..\src\TerrainShader.h">
       <Filter>Quelldateien\utils\shader</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\src\hilfsklasse.h">
+      <Filter>Quelldateien\utils\yourclasses</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
